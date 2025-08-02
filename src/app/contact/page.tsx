@@ -123,7 +123,7 @@ export default function ContactPage() {
                 </div>
                 <CardTitle>Message Sent!</CardTitle>
                 <CardDescription>
-                  Thank you for reaching out to the Student Government Association. We'll get back to you as soon as
+                  Thank you for reaching out to the Student Government Association. We&apos;ll get back to you as soon as
                   possible.
                 </CardDescription>
               </CardHeader>

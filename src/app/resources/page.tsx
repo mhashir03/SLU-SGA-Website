@@ -426,7 +426,7 @@ export default function ResourcesPage() {
                   </div>
 
                   <div>
-                    <h3 className="font-medium mb-2">How do I reserve a room for my organization's meeting?</h3>
+                    <h3 className="font-medium mb-2">How do I reserve a room for my organization&apos;s meeting?</h3>
                     <p className="text-sm text-muted-foreground">
                       Room reservations can be made through the Room Reservation Request form available on this page.
                       Requests should be submitted at least two weeks in advance. For large events, please submit

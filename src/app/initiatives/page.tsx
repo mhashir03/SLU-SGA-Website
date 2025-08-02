@@ -55,7 +55,7 @@ export default function InitiativesPage() {
                     <li>Developing a mental health awareness campaign</li>
                   </ul>
                   <p>
-                    We've secured funding for two additional counselors and extended hours will begin next semester. The
+                    We&apos;ve secured funding for two additional counselors and extended hours will begin next semester. The
                     peer support program is currently in development with training scheduled for the fall.
                   </p>
                 </div>
@@ -96,7 +96,7 @@ export default function InitiativesPage() {
                     This initiative seeks to extend Pius Library hours during midterm and final exam periods to provide
                     students with 24/7 access to study spaces.
                   </p>
-                  <p>We've worked with library administration and campus security to develop a plan that ensures:</p>
+                  <p>We&apos;ve worked with library administration and campus security to develop a plan that ensures:</p>
                   <ul>
                     <li>24/7 access to the main floors during the two weeks before finals</li>
                     <li>Extended hours (until 2 AM) during midterm weeks</li>

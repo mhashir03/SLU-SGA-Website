@@ -29,7 +29,7 @@ export default function HistoryPage() {
               <div className="border-l-4 border-blue-700 pl-6">
                 <h3 className="text-xl font-semibold text-blue-700 mb-2">1960s-70s - Growth</h3>
                 <p className="text-gray-700">
-                  During the era of social change, SLU's student government evolved to address 
+                  During the era of social change, SLU&apos;s student government evolved to address 
                   civil rights, anti-war protests, and campus democracy initiatives.
                 </p>
               </div>
